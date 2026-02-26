@@ -2,7 +2,7 @@ import style from "./style.module.css"
 
 export default function Depoimentos({ ListaDepoimentos }) {
     return (
-        <div className={style.container}>
+        <div id="Depoimentos" className={style.container}>
             <div className={style.titulo}>
                 <h3>DEPOIMENTOS</h3>
                 <h1>O que dizem nosso clientes</h1>

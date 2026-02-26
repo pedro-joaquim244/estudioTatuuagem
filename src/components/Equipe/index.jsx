@@ -7,7 +7,7 @@ import Artista3 from "../../imagens/artista3.jpg";
 
 export default function NossaEquipe() {
     return (
-        <section className={style.section}>
+        <section id="Equipe" className={style.section}>
 
             <div className={style.container}>
                 <div className={style.titulo}>

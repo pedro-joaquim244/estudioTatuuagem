@@ -2,7 +2,7 @@ import style from "./style.module.css";
 
 export default function Contato({ ListaContatos }) {
     return (
-        <div className={style.container}>
+        <div id="Contato"className={style.container}>
             <div className={style.titulo}>
                 <h3>CONTATO</h3>
                 <h1>O que Vamos conversar ?</h1>

@@ -8,7 +8,7 @@ import styles from "./style.module.css";
 
 export default function Patrocinadores() {
     return (
-        <div className={styles.container}>
+        <div id="Patrocinadores" className={styles.container}>
             <div className={styles.titulo}>
                 <h3>NOSSOS PATROCINADORES</h3>
 

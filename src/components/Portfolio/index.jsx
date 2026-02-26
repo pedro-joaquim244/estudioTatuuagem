@@ -9,7 +9,7 @@ import Aquarela from "../../imagens/Aquarela.webp";
 import CardTattoo from "../../components/CardTattoo";
 export default function Portfolio() {
     return (
-    <section className={style.tudo}>
+    <section id="Portfolio" className={style.tudo}>
              <div className={style.titulo}>
                             <h3>Portfólio</h3>
                             <h1>Nossos trabalhos</h1>

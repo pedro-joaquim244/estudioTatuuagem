@@ -1,0 +1,56 @@
+.cartao {
+  margin-top: 15px ;
+  margin-bottom: 15px;
+  width: 867px;
+  height: 62px;
+  background-color: #121212;
+  border-radius: 8px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  transition: height 0.4s ease;
+}
+
+.expandido {
+  height: 160px; /* altura quando abre */
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+}
+
+.pergunta {
+  font-size: 18px;
+  margin: 0;
+          color: #FFC821;
+}
+
+.botao {
+        color: #FFC821;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+/* gira a seta quando abre */
+.girar {
+  transform: rotate(180deg);
+}
+
+.resposta {
+  color: #C6C6C6;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.mostrar {
+  opacity: 1;
+  margin-top: 10px;
+}

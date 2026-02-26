@@ -27,7 +27,7 @@ function CardDiferencial({ icon, titulo, descricao }) {
 
 export default function Diferenciais() {
   return (
-    <section className={styles.container}>
+    <section id="Diferenciais" className={styles.container}>
       <span className={styles.subtitulo}>DIFERENCIAIS</span>
 
       <h1 className={styles.tituloPrincipal}>

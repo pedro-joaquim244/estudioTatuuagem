@@ -10,11 +10,11 @@ import Patrocinadores from "./components/Patrocinadores";
 import Depoimentos from "./components/depoimentos";
 import Footer from "./components/Footer";
 import Contato from "./components/Contato";
+import FAQ from "./components/FAQ";
 import { listaServicos } from "./Data/servicos";
 import { ListaDepoimentos } from "./Data/depoimentos";
 import { ListaContato } from "./Data/contato";
 import Artistas from "./components/Artistas";
-
 
 
 function App() {
@@ -28,12 +28,13 @@ function App() {
       <Servicos
         listaServicos={listaServicos}
       />
-      <NossaEquipe/>
+      <NossaEquipe />
       <Depoimentos
         ListaDepoimentos={ListaDepoimentos}
       />
+      <FAQ/>
       <Patrocinadores />
-      
+
       <Contato
         ListaContatos={ListaContato}
       />

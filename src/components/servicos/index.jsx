@@ -3,7 +3,7 @@ import style from "./style.module.css"
 
 export default function Servicos({ listaServicos }) {
     return (
-        <div className={style.container}>
+        <div id="servicos"className={style.container}>
             <div className={style.titulo}>
                 <h3>SERVIÇOS</h3>
                 <h1>O que oferecemos</h1>

@@ -2,29 +2,71 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding: 0 80px;
     height: 95px;
-
     background-color: #121212;
-
     img {
         height: 100px;
         cursor: pointer;
         transition: 0.3s;
-
         &:hover {
             transform: scale(1.05);
         }
     }
 }
 
+.voltarCima {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #111, #2a2a2a);
+  border-radius: 50%;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  z-index: 999;
+
+&:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(135deg, #000, #444);
+}
+
+ img {
+  width: 22px;
+  height: 22px;
+  filter: invert(1); /* deixa branco se for seta preta */
+  transition: transform 0.3s ease;
+
+
+&:hover {
+  transform: translateY(-3px);
+}
+
+}
+}
+
+
+
+
+
+
 
 .menu {
     display: flex;
     align-items: center;
     gap: 40px;
-
     a {
         text-decoration: none;
         color: white;
@@ -32,9 +74,9 @@
         font-size: 18px;
         transition: 0.3s ease;
         font-family: "Inria Serif", serif;
-
         &:hover {
             color: #facc15;
+            cursor: pointer;
         }
     }
 }
@@ -44,20 +86,15 @@
     display: flex;
     align-items: center;
     gap: 8px;
-
     padding: 10px 22px;
-
     background: linear-gradient(90deg, #facc15, #f97316);
     border: none;
     border-radius: 14px;
-
-    color: black;
+    color: #000;
     font-weight: 600;
     font-size: 15px;
-
     cursor: pointer;
     transition: 0.3s ease;
-
     &:hover {
         transform: scale(1.05);
         box-shadow: 0 6px 15px rgba(249, 115, 22, 0.4);
