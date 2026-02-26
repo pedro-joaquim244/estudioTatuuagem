@@ -1,0 +1,86 @@
+@font-face {
+    font-family: 'algerian';
+    src: url("../../imagens/algerian.ttf") format("truetype"),
+        url("../../imagens/algerian.ttf") format("opentype");
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+.titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    font-family: 'algerian';
+    font-weight: 200;
+
+    h3 {
+        font-family: 'algerian';
+        font-weight: 100;
+        color: #FFC821;
+    }
+
+    
+    h1{ 
+        font-family: 'Inria Serif';
+        font-size: 50px;
+    }
+    p{
+        font-family: 'Inria Serif';
+        width: 440px;
+        font-size: 14spx;
+        text-align: center;
+        text-wrap: wrap;
+       color: #b3b3b3;
+    }
+
+}
+
+
+.depoimentos{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 400px;
+    width: 100%;
+    font-family: 'Inria Serif';
+    
+}
+
+.depoimento{
+    padding: 20px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 15px;
+    border: solid 1px #474747;
+    flex-direction: column;
+    width: 400px;
+    background-color: #1B1B1B;
+    color: white;
+    transition: 0.2s;
+    &:hover{
+        transform: scale(1.02);
+        border: #FFC821 solid 1px;
+    }
+}
+
+
+
+.perfil{
+    display: flex;
+    gap: 10px;
+    img{
+        border: solid 1px #FFC821;
+        border-radius: 100px;
+        object-fit: cover;
+        width: 50px;
+        height: 50px;
+    }
+}
+
+.container{
+    margin-top: 102px ;
+}

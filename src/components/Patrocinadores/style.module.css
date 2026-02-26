@@ -1,0 +1,62 @@
+.Hobbies-wrapper {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 32px;
+}
+
+.Hobbies {
+    display: flex;
+    gap: 16px;
+    width: max-content;
+    animation: deslizar 30s linear infinite;
+    height: 200px;
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.container {
+    background-color: #121212;
+    margin: 62px 0px;
+}
+
+.titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    font-family: 'algerian';
+    font-weight: 200;
+    background-color: #121212;
+    margin-bottom: 32px;
+
+    h3 {
+        font-family: 'algerian';
+        font-weight: 100;
+        color: #FFC821;
+    }
+
+
+    h1 {
+        font-family: 'Inria Serif';
+        font-size: 50px;
+    }
+
+    p {
+        font-family: 'Inria Serif';
+        width: 440px;
+        font-size: 14spx;
+        text-align: center;
+        text-wrap: wrap;
+        color: #b3b3b3;
+    }
+
+}

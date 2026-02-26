@@ -1,0 +1,50 @@
+.portfolio{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    gap: 32px;
+    background-color: #121212;
+        margin-bottom: 40px;
+
+}
+
+.titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    font-family: 'algerian';
+    font-weight: 200;
+    background-color: transparent;
+
+    h3 {
+        font-family: 'algerian';
+        font-weight: 100;
+        color: #FFC821;
+    }
+
+    
+    h1{ 
+        font-family: 'Inria Serif';
+        font-size: 50px;
+    }
+    p{
+        font-family: 'Inria Serif';
+        width: 440px;
+        font-size: 14spx;
+        text-align: center;
+        text-wrap: wrap;
+        color: #b3b3b3;
+    }
+
+}
+
+.tudo{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 62px;
+    background-color: #121212;
+    margin-top: 42px;
+}

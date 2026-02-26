@@ -1,0 +1,76 @@
+.section {
+    background-color: #121212;
+    padding: 0px 10px 0px 40px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin: 70px 0px;
+    gap: 62px;
+}
+
+.header {
+    max-width: 650px;
+    margin: 0 auto 70px auto;
+}
+
+.header h3 {
+    color: #d4af37;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    font-family: 'algerian';
+}
+
+.header h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.header p {
+    font-size: 14px;
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 64px;
+    width: 1350px;
+    margin: 0px auto;
+}
+
+
+
+.titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    font-family: 'algerian';
+    font-weight: 200;
+
+    h3 {
+        font-family: 'algerian';
+        font-weight: 100;
+        color: #FFC821;
+    }
+
+
+    h1 {
+        font-family: 'Inria Serif';
+        font-size: 50px;
+    }
+
+    p {
+        font-family: 'Inria Serif';
+        width: 440px;
+        font-size: 14spx;
+        text-align: center;
+        text-wrap: wrap;
+        color: #b3b3b3;
+    }
+}

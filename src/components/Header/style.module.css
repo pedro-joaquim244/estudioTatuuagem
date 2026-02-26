@@ -1,0 +1,65 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 80px;
+    height: 95px;
+
+    background-color: #121212;
+
+    img {
+        height: 100px;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+}
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        font-size: 18px;
+        transition: 0.3s ease;
+        font-family: "Inria Serif", serif;
+
+        &:hover {
+            color: #facc15;
+        }
+    }
+}
+
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 22px;
+
+    background: linear-gradient(90deg, #facc15, #f97316);
+    border: none;
+    border-radius: 14px;
+
+    color: black;
+    font-weight: 600;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 15px rgba(249, 115, 22, 0.4);
+    }
+}

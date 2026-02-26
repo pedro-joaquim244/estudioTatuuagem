@@ -1,0 +1,93 @@
+* {
+  font-family: "Inria Serif", serif;
+}
+
+.card {
+  background-color: #000;
+  border-radius: 35px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: 0.4s ease;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* QUADRADO CENTRAL */
+.imageWrapper {
+  width: 200px;
+  height: 200px;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.image {
+  width: 92%;
+  height: 297px;
+  object-fit: cover;
+  margin-top: 9px;
+  border-radius: 32px;
+}
+
+/* INFO */
+.info {
+  margin-top: 20px;
+}
+
+.destaque {
+  color: #d4af37;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.nome {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.tags {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.tag {
+  background-color: #1e1e1e;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.instagram {
+  font-size: 14px;
+  opacity: 0.8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+
+  svg {
+    font-size: 16px;
+    display: flex;
+    margin-top: 2px;
+  }
+}
+
+
+.overlay {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 12px;
+}
